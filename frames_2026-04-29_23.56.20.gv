@@ -1,0 +1,8 @@
+digraph G {
+"odom" -> "base_link"[label=" Broadcaster: default_authority\nAverage rate: 50.18\nBuffer length: 5.102\nMost recent transform: 1777481780.291988\nOldest transform: 1777481775.190341\n"];
+"base_link" -> "laser"[label=" Broadcaster: default_authority\nAverage rate: 10.195\nBuffer length: 5.1\nMost recent transform: 1777481780.298552\nOldest transform: 1777481775.198233\n"];
+edge [style=invis];
+ subgraph cluster_legend { style=bold; color=black; label ="view_frames Result";
+"Recorded at time: 1777481780.3187194"[ shape=plaintext ] ;
+}->"odom";
+}
